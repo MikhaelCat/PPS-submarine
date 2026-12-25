@@ -123,3 +123,5 @@ while True:
 ## 📄 License & Attribution
 
 Developed by [MikhaelCat](https://github.com/MikhaelCat) as part of marine robotics engineering research and educational intensives.
+
+**All Rights Reserved — No unauthorized forking, copying, modification, redistribution, or AI/ML training/scraping** without explicit written permission from [MikhaelCat](https://github.com/MikhaelCat). See [`LICENSE`](LICENSE) (including EU DSM Directive Art. 4(3) TDM opt-out).
